@@ -544,6 +544,20 @@ The CRM includes a built-in dialer, so you can call prospects without leaving th
 
 When a call starts, a call widget appears and stays visible while you work, so you can look at the lead's profile, timeline, and previous notes during the conversation.
 
+### What calls cost
+
+Calls use **Dialer Credits**, a balance of their own: they never touch your ST Credits. The Dialer add-on includes **400 Dialer Credits a month** and 1 phone number, and you can add more credits at **$0.025 each**.
+
+| Call | Dialer Credits |
+|---|---|
+| Outbound call | 2 per minute (rounded up) |
+| Inbound call, local number | 1 per minute |
+| Inbound call, toll-free number | 2 per minute |
+| Call recording | +0.5 per minute |
+| Missed or unanswered call | Free |
+
+See your balance and every call charge under **Settings → Billing & Usage → Credits → Dialer**. When the balance reaches zero, new calls can't be placed until you add credits.
+
 ### Call notes
 
 Notes you take during or after a call are saved to the lead and appear in the **Call Notes** tab on their profile. This gives you and your team the full calling history for every lead in one place.

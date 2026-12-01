@@ -121,6 +121,7 @@ Anything that reads or changes your workspace data:
 
 ### Things to know
 
+- **Chatting with Copilot uses AI Credits**, charged by how much AI each reply needed (simple questions use very little). Email Outreach and All-in-One plans include AI Credits every month, and you can add more at $10 per 400.
 - **Actions cost what they'd cost anyway.** Adding leads to a list consumes lead credits whether you do it through Copilot or the UI.
 - **CRM actions need a CRM subscription** even with WARP Mode on.
 - **Some actions apply immediately.** Copilot will confirm what it did afterwards rather than always asking first — so be clear in your request.

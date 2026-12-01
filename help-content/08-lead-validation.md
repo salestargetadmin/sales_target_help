@@ -25,9 +25,9 @@ Click **Lead Validation** in the left sidebar. The landing page is a dashboard s
 
 Leads enriched through **Lead Explorer** are already verified, so validation matters most for **data you brought in from somewhere else** — CSV imports, purchased lists, scraped lists, or anything more than a few months old. Around 2% of B2B addresses go stale every month as people change jobs.
 
-### It uses its own credits
+### What it costs
 
-Validation runs on **email verification credits**, which are a **separate balance from ST Credits**. Running out of one doesn't affect the other. See **Verification Credits & Plans**.
+Validation is paid from your **ST Credits**: **0.25 credits per email** checked, whether you verify one address or a whole list. See **Verification Credits & Plans**.
 
 ---
 
@@ -43,7 +43,7 @@ The result card tells you whether the address is valid and gives it a **score ou
 | **Type** | **Company**, **Personal**, **Disposable**, or **Spam Trap** |
 | **Email Status** | **Valid** or **Invalid** — the overall verdict |
 
-A single check costs **0.1 credits**.
+A single check costs **0.25 ST Credits**.
 
 ### What the score means
 
@@ -68,7 +68,7 @@ Go to **Lead Validation → Validate Email List**. Give the list a **List Name**
 
 You can use one or the other, not both. Choosing one clears the other.
 
-Click to start the job. Bulk verification costs **1 credit per email**.
+Click to start the job. Bulk verification costs **0.25 ST Credits per email**, and only rows that actually contain an email address are charged: headers, blank lines and rows without a valid address cost nothing.
 
 ### While it runs
 
@@ -120,8 +120,8 @@ Enter **First Name**, **Last Name**, and the company **Domain**, then click **Fi
 
 | What you provide | Cost |
 |---|---|
-| A name **and** domain | **5 credits** |
-| Domain only | **10 credits** |
+| A name **and** domain | **12.5 ST Credits** |
+| Domain only | **25 ST Credits** |
 
 Searching with a name is both cheaper and far more accurate, so supply one whenever you have it.
 
@@ -131,14 +131,14 @@ Treat **low confidence** results as guesses. Run anything below high confidence 
 
 ## Article 6 — Verification Credits & Plans
 
-Validation runs on **email verification credits** — a balance **separate from ST Credits**. Spending one has no effect on the other.
+Validation is paid from your **ST Credits** — the same balance Lead Explorer uses (1 ST Credit unlocks 1 verified email there).
 
 | Action | Cost |
 |---|---|
-| Verify a single email | **0.1 credits** |
-| Verify a list, per email | **1 credit** |
-| Find an email (name + domain) | **5 credits** |
-| Find an email (domain only) | **10 credits** |
+| Verify a single email | **0.25 ST Credits** |
+| Verify a list, per email | **0.25 ST Credits** (rows without an email address are free) |
+| Find an email (name + domain) | **12.5 ST Credits** |
+| Find an email (domain only) | **25 ST Credits** |
 
 Credits are shared across your whole organization, not per user.
 

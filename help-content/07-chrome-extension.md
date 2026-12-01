@@ -221,8 +221,10 @@ Hovering the eye tells you the cost before you click.
 
 | Field | Cost |
 |---|---|
-| **Email** | 2 ST Credits |
+| **Email** | 1 ST Credit |
 | **Phone** | 5 ST Credits |
+
+You're only charged when something is found.
 
 **Email and phone are unlocked separately.** Revealing someone's email doesn't reveal their phone, and doesn't charge you for it. Unlock only what you need.
 
@@ -237,9 +239,9 @@ Once a contact is unlocked it stays unlocked — for you and for everyone in you
 Because that can be a lot of credits, it always confirms first:
 
 > **Access all leads?**
-> This will reveal email & phone for 12 leads and spend about 84 credits. Already-accessed contacts are skipped.
+> This will reveal email & phone for 12 leads and spend about 72 credits. Already-accessed contacts are skipped.
 
-The button shows the exact total — **Access (84 credits)** — so you know what you're committing to. Click **Cancel** to back out; nothing is spent.
+The button shows the exact total — **Access (72 credits)** — so you know what you're committing to. Click **Cancel** to back out; nothing is spent.
 
 Two things to note:
 - **Already-accessed contacts are skipped**, and don't count toward the total.
@@ -411,11 +413,11 @@ On a LinkedIn profile, the Companies tab shows the **profile's employer** instea
 - **Number of Locations**
 - **Ticker** symbol, for public companies
 
-**Cost: 1 ST Credit.**
+**Cost: 0.1 ST Credits** (the company record, which also unlocks technographics).
 
 **Technographics** — the company's **tech stack**, shown as tags. Useful for qualifying by the tools a company already runs.
 
-**Cost: 2 ST Credits.**
+**Cost: 0.1 ST Credits** — or free if you already unlocked the company's firmographics, since both come from the same company record.
 
 ### Unlocking a section
 
@@ -423,7 +425,7 @@ Click the small **eye button with the credit number** on the section header. The
 
 ### Already unlocked, no charge
 
-If anyone in your organization has already unlocked a company's firmographics or technographics, the section loads automatically with **no eye button and no charge**. You only ever pay once per company per enrichment type.
+If anyone in your organization has already unlocked a company's firmographics or technographics, the section loads automatically with **no eye button and no charge**. You only ever pay once per company.
 
 ### If no data comes back
 
@@ -450,10 +452,9 @@ Top right of the panel header. It shows your credits used against your total, wi
 
 | Action | Cost |
 |---|---|
-| Unlock an **email** | 2 ST Credits |
+| Unlock an **email** | 1 ST Credit |
 | Unlock a **phone number** | 5 ST Credits |
-| Unlock **Firmographics** for a company | 1 ST Credit |
-| Unlock **Technographics** for a company | 2 ST Credits |
+| Unlock a company's **Firmographics** or **Technographics** | 0.1 ST Credits for the company record (both together, once per company) |
 | Searching, browsing, adding to lists | Free |
 
 Searching — whether by filters, by AI Copilot, by domain, or by LinkedIn profile — never costs credits. You only pay when you unlock something.
