@@ -348,11 +348,11 @@ This is the full reference for what each enrichment gives you and what it costs.
 
 ### How credit pricing works
 
-Each enrichment type has a fixed price per lead. When you enrich in bulk, the cost is:
+Each enrichment has a fixed price per lead, and **1 ST Credit unlocks 1 verified email**. When you enrich in bulk, the cost is:
 
 **Price per enrichment × number of leads**
 
-So enriching 10 leads for both email and phone costs (2 + 5) × 10 = **70 credits**.
+So enriching 10 leads for both email and phone costs (1 + 5) × 10 = **60 credits**.
 
 Two rules always apply:
 
@@ -363,30 +363,16 @@ Two rules always apply:
 
 | Enrichment | Credits | What you get |
 |---|---|---|
-| Email Address | 2 | Verified work email address |
+| Email Address | 1 | Verified work email address (catch-all addresses included) |
 | Phone Number | 5 | Direct phone and mobile number where available |
-| Professional Profile | 1 | Expanded professional and career details |
-| Individual's Social Media Presence | 5 | Recent LinkedIn activity — post count, average likes and comments, days since last post |
+| Professional Profile | 0.5, **free** with an email or phone | Expanded professional and career details |
 
 ### Company enrichments
 
 | Enrichment | Credits | What you get |
 |---|---|---|
-| Firmographics | 1 | Size, revenue, industry, headquarters, description, locations |
-| Financial Metrics | 1 | Financial indicators for public companies |
-| Funding & Acquisitions | 1 | Funding rounds, investors, and acquisition history |
-| Website Keyword Search | 1 | Searches the company's website for keywords you specify |
-| Technographics | 2 | The company's tech stack |
-| Webstack (BuiltWith) | 2 | Technologies detected on the company's website |
-| Website Traffic | 2 | Website traffic estimates |
-| Employee Ratings | 2 | How the company is rated by its employees |
-| Workforce Trends | 2 | Hiring and headcount trends |
-| Company Hierarchy | 2 | Parent, subsidiary, and branch relationships |
-| Company Social Media Presence | 2 | The company's recent LinkedIn activity |
-| Intent Data (Bombora) | 3 | Topics the company is actively researching, with an intent score |
-| Lookalike Companies | 5 | Companies similar to the target |
-
-Public companies also have dedicated enrichments — **Business Challenges**, **Competitive Landscape**, and **Strategic Insights** (2 credits each), drawn from their 10-K filings.
+| Company record | 0.1 per company | Firmographics, tech stack, webstack and funding together. Unlocking any of them unlocks the record, charged once per company |
+| Lookalike Companies | 2.5 | 25 companies similar to the target |
 
 Exact prices for every enrichment are shown in the **Enrichments** drawer before you confirm, along with a **Credit Impact** preview showing your balance before and after.
 
@@ -402,9 +388,8 @@ All filters are free to use too, including seniority, company size, and revenue.
 
 ### Notes on specific enrichments
 
-- **Website Keyword Search** requires you to enter the keywords you want to search for.
-- **Intent Data (Bombora)** lets you optionally set a minimum intent score (0-100) to only return companies above a threshold.
-- **Social Media Presence** covers **LinkedIn activity** specifically.
+- The **Professional Profile** comes free whenever the same lead gets an email or phone, in the same request or earlier.
+- The **Company record** is one purchase: once a company is unlocked, its firmographics, tech stack, webstack and funding are all yours.
 
 ### Checking your balance
 
@@ -418,10 +403,10 @@ Email and phone are the two enrichments most people use every day, so they're wo
 
 | Enrichment | Credits per lead | What you get |
 |---|---|---|
-| Email Address | 2 | Verified work email |
+| Email Address | 1 | Verified work email |
 | Phone Number | 5 | Direct phone and mobile where available |
 
-Unlocking both for the same lead costs **7 credits**.
+Unlocking both for the same lead costs **6 credits**, and the professional profile comes free with either.
 
 ### Unlock for one lead
 

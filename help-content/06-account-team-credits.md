@@ -1,7 +1,7 @@
 # Account, Team & Credits — Help Center Collection
 
 **Collection description (for the collection card):**
-> Manage your organization, invite team members, and understand how ST Credits and Email Credits work.
+> Manage your organization, invite team members, and understand how ST Credits, Email Credits, AI Credits and Dialer Credits work.
 
 Each `## Article N` section below is one Intercom article. UI labels are bolded exactly as they appear in the product.
 
@@ -123,24 +123,26 @@ Managing roles requires the **Edit roles & permissions** permission (Owners and 
 
 ## Article 3 — Understanding Credits: ST Credits vs Email Credits
 
-SalesTarget.ai uses **two separate credit balances**, and it's important to know which is which because they're spent on completely different things.
+SalesTarget.ai keeps **separate credit balances**, and it's important to know which is which because they're spent on completely different things.
 
 | Credit type | What it pays for |
 |---|---|
-| **ST Credits** | Finding and enriching leads, email validation, and calls |
+| **ST Credits** | Finding and enriching leads, and email validation. 1 ST Credit unlocks 1 verified email |
 | **Email Credits** | Sending campaign emails |
+| **AI Credits** | AI-written emails and Copilot |
+| **Dialer Credits** | Calls from the built-in CRM dialer (they come with the Dialer add-on) |
 
 ### Where to see your balance
 
 Both balances are always visible in the **Total Credits** widget at the top right of the screen. Click it to open a breakdown showing:
 
 - **Total Credit Usage** — an overview across all your credits
-- **ST Credits** — remaining vs total
-- **Email Credits** — remaining vs total
+- **ST Credits**, **Email Credits** and **AI Credits** — used vs total
+- **Dialer Credits** — how many you have left
 
 ### Credits are shared across your organization
 
-There's **one balance per organization**, not per member. Everyone on your team draws from the same ST Credit and Email Credit pools, so it's worth coordinating on larger enrichment or sending jobs.
+There's **one balance per organization**, not per member. Everyone on your team draws from the same pools, so it's worth coordinating on larger enrichment or sending jobs.
 
 ### Buying more
 
@@ -157,7 +159,7 @@ If a subscription payment fails, your plan enters a lapsed state and credits are
 
 ## Article 4 — ST Credits — What They're Used For
 
-**ST Credits** are your credits for everything involved in finding, enriching, and reaching leads — outside of actually sending emails.
+**ST Credits** are your credits for finding, enriching and validating leads. **1 ST Credit unlocks 1 verified email.**
 
 ### What ST Credits pay for
 
@@ -165,17 +167,17 @@ If a subscription payment fails, your plan enters a lapsed state and credits are
 
 | Enrichment | ST Credits |
 |---|---|
-| Email Address | 2 |
+| Email Address | 1 |
 | Phone Number | 5 |
-| Professional Profile | 1 |
-| Individual's Social Media Presence | 5 |
-| Intent Data (Bombora) | 3 |
+| Professional Profile | 0.5, **free** with an email or phone |
+| Company record (firmographics, tech stack, webstack, funding) | 0.1 per company |
+| Lookalike Companies | 2.5 |
 
 **Adding leads to a list** — 1 ST Credit per lead.
 
-**Email validation** — checking addresses in Lead Validation.
+**Email validation** — 0.25 ST Credits per email checked in Lead Validation. Email Finder costs 12.5 (name and domain) or 25 (domain only).
 
-**Calls** — calls made through the built-in CRM dialer draw from your ST Credits.
+**Calls don't use ST Credits.** The built-in CRM dialer has its own **Dialer Credits** — see **How Pricing & Plans Work**.
 
 ### What doesn't cost ST Credits
 
@@ -202,36 +204,37 @@ See your balance in the **Total Credits** widget (top right). To top up, click *
 
 ### What Email Credits pay for
 
-One credit is consumed each time a campaign sends an email — but AI-personalized emails cost more:
+**One Email Credit is consumed each time a campaign sends an email**, AI-written or not. AI-personalized emails written with SalesTarget.ai's AI also use **AI Credits**, a separate balance:
 
-| Email type | Email Credits per email |
-|---|---|
-| Regular email (normal template) | **1** |
-| AI-personalized, using **your own LLM key** | **2** |
-| AI-personalized, using SalesTarget.ai's AI | **5** |
-| An AI step that falls back to your template | **1** |
+| Email type | Email Credits | AI Credits |
+|---|---|---|
+| Regular email (normal template) | **1** | — |
+| AI-personalized, using **your own LLM key** | **1** | — (your AI provider bills you) |
+| AI-personalized, using SalesTarget.ai's AI | **1** | Usually **about 0.3**; about **2.4** for the first email to each company |
+| An AI step that falls back to your template | **1** | — |
 
-### Why AI emails cost more
+### AI Credits
 
-AI personalization generates a unique email for every lead using their bio and company research. Connecting your own LLM key under **Settings → Preferences → User LLM** drops the cost from 5 to 2 credits per email. See **AI-Personalized Emails & Credit Costs** in the Cold Email Outreach collection.
+AI Credits pay for AI-personalized emails, the AI writer tools (AI Content Generator, Spintax, AI Sequence Generator) and Copilot. They're charged by how much AI each action actually used. Email Outreach and All-in-One plans include them every month (100 on Growth, 500 on Hypergrowth / Scale, 1,000 on Light Speed / Ultimate), and you can add more at **$10 per 400**. Connecting your own LLM key under **Settings → Preferences → User LLM** means AI emails and the AI writer use no AI Credits. See **AI-Personalized Emails & Credit Costs** in the Cold Email Outreach collection.
 
 ### Worked example
 
 A **1,000-lead campaign**:
 
-- Regular emails: **1,000 credits**
-- AI-personalized with your own LLM key: **2,000 credits**
-- AI-personalized with SalesTarget.ai's AI: **5,000 credits**
+- Regular emails: **1,000 Email Credits**
+- AI-personalized with your own LLM key: **1,000 Email Credits**, no AI Credits
+- AI-personalized with SalesTarget.ai's AI: **1,000 Email Credits** plus roughly **300 to 2,400 AI Credits**, depending mostly on how many different companies the leads work at
 
 ### Credit checks protect you
 
-- When you **start a campaign** with AI enabled, we check your balance up front and block the launch if you can't cover it — rather than letting it stall halfway.
-- If your balance **runs out mid-campaign**, the campaign is paused instead of sending emails you can't pay for. Top up and resume.
+- When you **start a campaign**, we check your Email Credits up front and block the launch if you can't cover one per email. AI Credits never block a launch; you get a warning with an estimate instead.
+- If your **Email Credits run out mid-campaign**, the campaign is paused instead of sending emails you can't pay for. Top up and resume.
+- If your **AI Credits run out**, the campaign keeps sending: AI steps use your normal template instead, and the campaign owner gets an alert.
 
 ### Making Email Credits go further
 
 - Use **AI personalization on your first step only**, where it has the most impact, and plain templates for follow-ups.
-- **Connect your own LLM key** to more than halve the cost of AI emails.
+- **Connect your own LLM key** so AI emails use no AI Credits.
 - **Validate your list first** so you're not spending credits sending to invalid addresses that bounce.
 
 ### Checking and topping up
@@ -248,7 +251,7 @@ This article explains how plans, add-ons, and billing fit together. For **curren
 
 SalesTarget.ai offers a range of plans at different tiers. Each plan bundles together:
 
-- A monthly allowance of **ST Credits** (for finding, enriching, and validating leads, and for calls)
+- A monthly allowance of **ST Credits** (for finding, enriching, and validating leads). Lead Explorer plans start at 5,000 a month on Launch, 12,500 on Builder and 25,000 on Expansion (up to 300,000)
 - A monthly allowance of **Email Credits** (for sending campaigns)
 - **Team seats** — 3 by default (see **Organizations & Team Members**)
 - Access to features across Lead Explorer, Cold Email, LinkedIn, the CRM, and Copilot
@@ -267,16 +270,17 @@ Beyond your plan's included allowances, you can add capacity as your team grows.
 |---|---|
 | **Extra team / CRM seats** | Add members beyond the 3 included seats |
 | **LinkedIn account slots** | Connect more LinkedIn accounts for outreach |
-| **Dialer & call credits** | Enable the CRM dialer with a bundle of call credits; add more credits as needed |
+| **Dialer** | Enables the CRM dialer with **400 Dialer Credits a month** and 1 phone number |
+| **Extra Dialer Credits** | More calling credits at **$0.025 each** a month, up to 10,000 more |
 | **Phone numbers** | Add local or toll-free numbers for the dialer |
 
-Call credits from the dialer add-on are added to your **ST Credit** balance, which is what calls draw from.
+**Dialer Credits are their own balance**, separate from ST Credits. Outbound calls use 2 Dialer Credits a minute. See your balance under **Settings → Billing & Usage → Credits → Dialer**, along with a history of every call charge.
 
 ### Buying credits vs upgrading
 
 There are two different ways to get more capacity, and it's worth knowing which you need:
 
-- **Buy more credits** — a one-off top-up when you've run low this month but your plan otherwise fits. Go to **Settings → Billing & Usage → Credits**, where you can top up **ST Credits** and **Email Credits** separately.
+- **Buy more credits** — a one-off top-up when you've run low this month but your plan otherwise fits. Go to **Settings → Billing & Usage → Credits**, where you can top up your credits.
 - **Upgrade your plan** — when you consistently need more each month. A higher plan gives you a larger recurring allowance rather than a one-time top-up. Go to the **Pricing** page or **Settings → Billing & Usage → Subscription**.
 
 ### Upgrading, downgrading, and switching

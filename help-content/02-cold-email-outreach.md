@@ -507,20 +507,26 @@ If you're not happy with the result, use **Regenerate** to produce a new version
 
 ## Article 11 — AI-Personalized Emails & Credit Costs
 
-AI personalization generates a **unique email for every individual lead**, written using that lead's bio and company research. It's the most effective personalization available in the platform — and it's the only feature that changes what you're charged per email, so it's worth understanding before you turn it on.
+AI personalization generates a **unique email for every individual lead**, written using that lead's bio and company research. It's the most effective personalization available in the platform. Every email still costs **1 Email Credit**; AI emails written with SalesTarget.ai's AI also use **AI Credits**, so it's worth understanding before you turn it on.
 
 ### ⚠️ What it costs
 
-| Email type | Credits per email |
-|---|---|
-| Regular email (normal template) | **1 credit** |
-| AI-personalized, using **your own LLM key** | **2 credits** |
-| AI-personalized, using SalesTarget.ai's AI | **5 credits** |
-| An AI step that falls back to your template | **1 credit** |
+| Email type | Email Credits | AI Credits |
+|---|---|---|
+| Regular email (normal template) | **1** | — |
+| AI-personalized, using **your own LLM key** | **1** | — (your AI provider bills you) |
+| AI-personalized, using SalesTarget.ai's AI | **1** | Usually **about 0.3**; about **2.4** for the first email to each company |
+| An AI step that falls back to your template | **1** | — |
 
-**A 1,000-lead campaign with AI personalization turned on costs 5,000 credits** — or **2,000 credits** if you've connected your own LLM key. The same campaign without AI costs 1,000.
+AI Credits are charged by how much AI each email actually used. The first email to a company costs more because it also researches the company; that research is reused for 60 days, so later emails to anyone at the same company cost the usual ~0.3.
 
-You're only charged the higher rate when an AI-generated email actually sends. If AI content isn't ready for a lead, that step falls back to your normal template and costs 1 credit.
+**A 1,000-lead campaign with AI personalization on one step** costs **1,000 Email Credits** plus AI Credits that depend mostly on how many different companies the leads work at: roughly **300 AI Credits** if they're all at a handful of companies, up to about **2,400** if every lead is at a different company. With your own LLM key it's just the 1,000 Email Credits.
+
+You're only charged AI Credits when an AI-generated email actually sends. If AI content isn't ready for a lead, or you've run out of AI Credits, that step sends your normal template instead and costs just 1 Email Credit.
+
+### Where AI Credits come from
+
+Email Outreach and All-in-One plans include AI Credits every month (100 on Growth, 500 on Hypergrowth / Scale, 1,000 on Light Speed / Ultimate). You can add more at **$10 per 400 AI Credits**, as a monthly add-on or a one-time top-up on the **Pricing** page. See your balance and every charge under **Settings → Billing & Usage → Credits → AI Credits**.
 
 ### Turn on AI personalization
 
@@ -545,26 +551,29 @@ Be specific about length, structure, and your ask. Vague prompts produce generic
 
 ### Cut the cost: connect your own LLM key
 
-Connecting your own AI provider key drops the cost from **5 credits to 2 credits per email** — a 60% saving.
+Connecting your own AI provider key means AI emails **use no AI Credits at all**: each one costs just the 1 Email Credit.
 
 1. Go to **Settings → User LLM**.
 2. Choose your provider. Seven are supported: **OpenAI, Anthropic (Claude), Google Gemini, xAI (Grok), Groq, DeepSeek, and Mistral**.
 3. Paste your API key and pick the model you want.
 4. Save.
 
-Your key is stored encrypted. You'll be billed by your AI provider directly for the generation, which is typically far cheaper than the credit difference.
+Your key is stored encrypted. You'll be billed by your AI provider directly for the generation.
 
 > The key belongs to the **campaign owner**. Whoever owns a campaign determines its pricing — so if you want your whole team on the lower rate, each person running campaigns needs their own key saved.
 
 ### Credit checks when starting a campaign
 
-If any step has AI personalization enabled, we check your balance before the campaign starts and **block the launch** if you don't have enough — rather than letting it start and stall halfway. You'll see:
+Before a campaign starts we check your **Email Credits** and **block the launch** if you can't cover one per email — rather than letting it start and stall halfway. You'll see:
 
-> "Campaign cannot be started. Not enough credits — 1000 email(s) require 5000 credits (5/email), but only 800 available."
+> "Campaign cannot be started. Not enough credits — 1000 email(s) require 1000 email credits, but only 800 available."
 
-The check is deliberately conservative: it assumes every email will be AI-generated.
+**AI Credits never block a launch.** If any step uses SalesTarget.ai's AI and your AI Credits look short, you'll see a warning with an estimate instead. The estimate is deliberately high: it assumes every lead is at a different company.
 
-If your balance runs out mid-campaign, the campaign is **paused** rather than sending anything you can't pay for. Top up and resume.
+During the campaign:
+
+- If your **Email Credits** run out, the campaign is **paused** rather than sending anything you can't pay for. Top up and resume.
+- If your **AI Credits** run out, the campaign keeps going: AI steps send your normal template instead, and the campaign owner gets an alert (once a day) so you can top up.
 
 ### Editing while a campaign is running
 
@@ -572,22 +581,22 @@ AI personalization settings are **read-only while a campaign is active**. You'll
 
 ### Is it worth it?
 
-AI personalization costs 5× a regular email, so use it where it pays back:
+AI personalization uses AI Credits on top of the Email Credit, so use it where it pays back:
 
 - **Use it on step 1**, where personalization has the biggest impact on reply rate, and use plain templates for follow-ups.
 - **Use it on high-value segments** rather than your entire list.
-- **Connect your own LLM key** if you're going to use it regularly — the saving is substantial at volume.
+- **Connect your own LLM key** if you're going to use it regularly — AI emails then use no AI Credits.
 - **Test it against a plain template** on a small batch before committing your whole list.
 
 ### Don't confuse these three AI features
 
-| Feature | What it does | Extra credit cost |
+| Feature | What it does | AI Credits |
 |---|---|---|
-| **AI Personalization** (this article) | A unique email per lead, at send time | Yes — 2 or 5 credits per email |
-| **AI Sequence Generator** | Drafts a whole sequence for you to edit | No |
-| **AI Content Generator** | Drafts a single email template | No |
+| **AI Personalization** (this article) | A unique email per lead, at send time | About 0.3 per email (about 2.4 for the first email to a company) |
+| **AI Sequence Generator** | Drafts a whole sequence for you to edit | A little each time you generate, by AI used |
+| **AI Content Generator** | Drafts a single email template | Usually a fraction of a credit, up to about 1.5 |
 
-Only **AI Personalization** changes your per-email cost.
+With your own LLM key, none of them use AI Credits. Every email sent costs 1 Email Credit either way.
 
 ---
 
@@ -725,7 +734,7 @@ Compare:
 ### Related AI features
 
 - **AI Sequence Generator** — drafts an entire multi-step sequence rather than one email
-- **AI Personalization** — writes a unique email for every lead at send time (costs extra credits per email)
+- **AI Personalization** — writes a unique email for every lead at send time (uses AI Credits on top of the 1 Email Credit per email)
 
 ---
 
@@ -948,7 +957,7 @@ Under **Select Account** — "Choose one or more accounts to send emails" — pi
 
 ### Owner
 
-Set the **Owner** of the campaign — "Select the owner of this campaign." The owner is the team member the campaign belongs to. On AI campaigns, the owner's account also determines credit pricing (see **AI-Personalized Emails & Credit Costs**).
+Set the **Owner** of the campaign — "Select the owner of this campaign." The owner is the team member the campaign belongs to. On AI campaigns, the owner's account also decides whether AI Credits are used: if the owner has their own LLM key, AI emails use none (see **AI-Personalized Emails & Credit Costs**).
 
 ### CC and BCC
 
